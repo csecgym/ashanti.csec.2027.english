@@ -94,6 +94,81 @@
     "Rewrite one River Mouth News post in Standard English. Keep one quotation in Creole, inside quotation marks.",
     "Check every answer with V, S, T, N: two minutes per answer."
    ]
+  },
+  {
+   "n": 4,
+   "week": 2,
+   "session": 1,
+   "date": "Mon 30 Nov 2026",
+   "title": "Full Stops That Save Marks",
+   "summary": "The main-clause test finds every comma splice: find the verbs, count the clauses. Four ways to fix a splice, the FANBOYS, and four apostrophe mistakes on Ashanti's mother's cook-shop sign.",
+   "video_id": "jG6GEL2QA60",
+   "question_sheet": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-04-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-04-answers.pdf",
+   "corrections": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-04-corrections.pdf",
+   "lessons": [
+    {
+     "n": 4,
+     "title": "Paragraphs That Work",
+     "video_id": "lX2pwMDm4gw",
+     "why": "Sets up the next session, Paragraphs That Work (Wed 2 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 4: Paragraphs That Work.",
+    "Check your River Mouth News piece with the main-clause test before you send it.",
+    "Very Sturdy Tin Nails, plus: find the verbs, count the main clauses."
+   ]
+  },
+  {
+   "n": 5,
+   "week": 2,
+   "session": 2,
+   "date": "Wed 2 Dec 2026",
+   "title": "Paragraphs That Work",
+   "summary": "Ashanti's first River Mouth News piece in Standard English, with Miss Pearl's words kept in Creole. The grammar is clean, but it is one block with three ideas. Topic sentences, linking words with jobs, and a jumbled paragraph.",
+   "video_id": "JQUC_f7FZ5g",
+   "question_sheet": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-05-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-05-answers.pdf",
+   "corrections": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-05-corrections.pdf",
+   "lessons": [
+    {
+     "n": 6,
+     "title": "Denotation and Connotation",
+     "video_id": "gA09P-jM_LI",
+     "why": "Sets up the next session, Words With Weight (Fri 4 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 6: Denotation and Connotation.",
+    "Rewrite Water Day on Market Street in three paragraphs, with a linking word of each job. Post it on Saturday.",
+    "Read one Gleaner article and underline the topic sentences."
+   ]
+  },
+  {
+   "n": 6,
+   "week": 2,
+   "session": 3,
+   "date": "Fri 4 Dec 2026",
+   "title": "Words With Weight",
+   "summary": "Words with weight: denotation and connotation, loaded words in Ashanti's newsletter, and register. A journalist chooses every word, and a letter to the principal shows why the reader decides the register.",
+   "video_id": "zh31GRvxZNQ",
+   "question_sheet": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-06-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-06-answers.pdf",
+   "corrections": "https://csecgym.github.io/ashanti.csec.2027.english/sheets/ep-06-corrections.pdf",
+   "lessons": [
+    {
+     "n": 7,
+     "title": "Main and Subordinate Ideas",
+     "video_id": "Ex3i5nhbOY8",
+     "why": "Sets up the next session, Main Ideas First (Mon 7 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 7: Main and Subordinate Ideas.",
+    "Post Water Day on Market Street on Saturday; send Mrs Campbell your letter on Monday.",
+    "Bring the diagnostic summary next week: we rewrite it."
+   ]
   }
  ]
 }

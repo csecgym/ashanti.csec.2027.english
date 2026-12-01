@@ -16,5 +16,8 @@ For every episode: the blank question sheet to try yourself, Ashanti's answers, 
 - [Episode 1: Meet Ashanti](https://youtu.be/LpPQWuEPMVY): [question sheet](sheets/ep-01-question-sheet.pdf), [answers](sheets/ep-01-answers.pdf), [corrections](sheets/ep-01-corrections.pdf)
 - [Episode 2: The Diagnosis and the Plan](https://youtu.be/PJJgeCGjyso): [question sheet](sheets/ep-02-question-sheet.pdf), [answers](sheets/ep-02-answers.pdf), [corrections](sheets/ep-02-corrections.pdf)
 - [Episode 3: Creole, Standard English and Agreement](https://youtu.be/2wSzsNw08m8): [question sheet](sheets/ep-03-question-sheet.pdf), [answers](sheets/ep-03-answers.pdf), [corrections](sheets/ep-03-corrections.pdf)
+- [Episode 4: Full Stops That Save Marks](https://youtu.be/jG6GEL2QA60): [question sheet](sheets/ep-04-question-sheet.pdf), [answers](sheets/ep-04-answers.pdf), [corrections](sheets/ep-04-corrections.pdf)
+- [Episode 5: Paragraphs That Work](https://youtu.be/JQUC_f7FZ5g): [question sheet](sheets/ep-05-question-sheet.pdf), [answers](sheets/ep-05-answers.pdf), [corrections](sheets/ep-05-corrections.pdf)
+- [Episode 6: Words With Weight](https://youtu.be/zh31GRvxZNQ): [question sheet](sheets/ep-06-question-sheet.pdf), [answers](sheets/ep-06-answers.pdf), [corrections](sheets/ep-06-corrections.pdf)
 
 Ashanti, her family and her school are fictional; Hurricane Melissa and its effect on schools in St Elizabeth are real.
