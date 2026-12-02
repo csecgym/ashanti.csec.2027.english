@@ -9,6 +9,16 @@
   "series_playlist": "https://www.youtube.com/playlist?list=PLXU28KFyF9wc",
   "course_playlist": "https://www.youtube.com/playlist?list=PLRswZPD3igNs"
  },
+ "shorts": [
+  {
+   "title": "Ashanti's journey so far",
+   "video_id": "FT7yE1iFuBs"
+  },
+  {
+   "title": "Meet Ashanti",
+   "video_id": "ObCsX-LEeoY"
+  }
+ ],
  "episodes": [
   {
    "n": 1,
